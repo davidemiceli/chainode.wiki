@@ -1,6 +1,6 @@
 # REST APIs - Status
 
-Returns json data about the status of the peer.
+Returns if the status of the peer is active (it is up and running).
 
 ### Endpoint
 
