@@ -1,6 +1,11 @@
-# Chainode
+<p align="center">
+  <a href="https://github.com/davidemiceli/chainode" target="_blank" rel="noopener noreferrer">
+    <img src="/davidemiceli/chainode/blob/master/docs/img/logo.png" alt="Chainode logo">
+  </a>
+</p>
+<h1 align="center">Chainode</h1>
 
-#### *Fast, Highly Scalable, and Lightweight Private Blockchain Network*
+<h4 align="center"><em>Fast, Highly Scalable, and Lightweight Private Blockchain Network</em></h4>
 
 ## Introduction
 
