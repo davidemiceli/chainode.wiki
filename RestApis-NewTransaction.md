@@ -4,7 +4,7 @@ Propose a new transaction as new block to be validated by other peers.
 
 ### Endpoint
 
-`GET` `/api/block/propose`
+`POST` `/api/block/propose`
   
 ### URL Params
 
