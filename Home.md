@@ -12,6 +12,7 @@ Chainode is written in pure Javascript for Node.js, and it is based on Kafka as 
 - [**Introduction**](https://github.com/davidemiceli/chainode/wiki)
 - [**Features**](https://github.com/davidemiceli/chainode/wiki/Features)
 - [**How it works**](https://github.com/davidemiceli/chainode/wiki/HowItWorks)
+- [**Requirements**](https://github.com/davidemiceli/chainode/wiki/Requirements)
 - [**Getting Started**](https://github.com/davidemiceli/chainode/wiki/GettingStarted) 
 - [**Configurations**](https://github.com/davidemiceli/chainode/wiki/Configurations)
 - [**Development**](https://github.com/davidemiceli/chainode/wiki/Development)
