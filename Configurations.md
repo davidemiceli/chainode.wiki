@@ -3,7 +3,7 @@ The configurations are loaded by a json file. An example of configuration can be
 
 The fields are the followings:
 
-| Field | Optional | type | Description |
+| Field | Optional | Type | Description |
 | --- | --- | --- | --- |
 | `blockchain` | no | *string* | The name of the blockchain |
 | `organization` | no | *string* | The organization to which the peer belongs |
