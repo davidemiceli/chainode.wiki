@@ -42,5 +42,5 @@ Returns statistics about the status of the peer.
 ### Sample Call
 
 ```bash
-curl -X GET http://172.25.255.50:8080/api/stats -H "Content-Type: application/json"
+curl -X GET http://<peer-host>/api/stats -H "Content-Type: application/json"
 ```
