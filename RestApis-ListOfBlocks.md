@@ -4,7 +4,7 @@ Returns the list of validated blocks stored on the ledger.
 
 ### Endpoint
 
-`GET` `/api/stats`
+`POST` `/api/block/list`
   
 ### URL Params
 
