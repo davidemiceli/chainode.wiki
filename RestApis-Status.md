@@ -23,5 +23,5 @@ Returns if the status of the peer is active (it is up and running).
 ### Sample Call
 
 ```bash
-curl -X GET http://172.25.255.50:8080/api -H "Content-Type: application/json"
+curl -X GET http://<peer-host>/api -H "Content-Type: application/json"
 ```
