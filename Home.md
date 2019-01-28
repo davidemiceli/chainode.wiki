@@ -9,15 +9,15 @@ Chainode is a private blockchain designed to be fast, lightweight, and highly sc
 Chainode is written in pure Javascript for Node.js, and it is based on Kafka as communication system and block order. It is a work in progress.
 
 ## Table of contents
-- [**Introduction**](https://github.com/davidemiceli/chainode/wiki)
-- [**Features**](https://github.com/davidemiceli/chainode/wiki)
-- [**How it works**](https://github.com/davidemiceli/chainode/wiki)
-- [**Configurations**](https://github.com/davidemiceli/chainode/wiki)
-- [**Development**](https://github.com/davidemiceli/chainode/wiki)
-- [**REST APIs**](https://github.com/davidemiceli/chainode/wiki)
-  - [**Status**](https://github.com/davidemiceli/chainode/wiki)
-  - [**List of blocks**](https://github.com/davidemiceli/chainode/wiki)
-  - [**New transaction**](https://github.com/davidemiceli/chainode/wiki)
+- [**Introduction**](https://github.com/davidemiceli/chainode/wiki/Introduction)
+- [**Features**](https://github.com/davidemiceli/chainode/wiki/Features)
+- [**How it works**](https://github.com/davidemiceli/chainode/wiki/HowItWorks)
+- [**Configurations**](https://github.com/davidemiceli/chainode/wiki/Configurations)
+- [**Development**](https://github.com/davidemiceli/chainode/wiki/Development)
+- [**REST APIs**](https://github.com/davidemiceli/chainode/wiki/RestApis)
+  - [**Status**](https://github.com/davidemiceli/chainode/wiki/RestApis-Status)
+  - [**List of blocks**](https://github.com/davidemiceli/chainode/wiki/RestApis-ListOfBlocks)
+  - [**New transaction**](https://github.com/davidemiceli/chainode/wiki/RestApis-NewTransaction)
 
 ## License
 
