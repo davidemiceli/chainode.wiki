@@ -9,7 +9,7 @@ Chainode is a private blockchain designed to be fast, lightweight, and highly sc
 Chainode is written in pure Javascript for Node.js, and it is based on Kafka as communication system and block order. It is a work in progress.
 
 ## Table of contents
-- [**Introduction**](https://github.com/davidemiceli/chainode/wiki/Introduction)
+- [**Introduction**](https://github.com/davidemiceli/chainode/wiki)
 - [**Features**](https://github.com/davidemiceli/chainode/wiki/Features)
 - [**How it works**](https://github.com/davidemiceli/chainode/wiki/HowItWorks)
 - [**Configurations**](https://github.com/davidemiceli/chainode/wiki/Configurations)
