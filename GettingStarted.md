@@ -1,12 +1,24 @@
 # Getting Started
 
-### Installation
+### Docker
+Chainode docker image is available on DockerHub: https://hub.docker.com/r/davidemiceli/chainode.
+
+To run a Chainode peer on a docker container:
+```bash
+docker run --name peer001 \
+-p 8000:8000 \
+-v /path/to/configs.json:/configs.json \
+-e CONFIGS=/configs.json \
+-d chainode
+```
+
+### Installation via npm package manager
 To install chainode with npm package manager:
 ```bash
 npm install chainode
 ```
 
-### Start a peer
+#### Start a peer
 To run the chainode peer, the Kafka peers and the Storage peers must be running and available.
 
 Create the Kafka topic (if not exist):
