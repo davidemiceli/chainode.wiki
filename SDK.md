@@ -1,5 +1,5 @@
 # Node.js SDK
-To handle the blockchain, there is the javascript SDK.
+To handle a chainode peer, there is also the javascript SDK.
 
 Follow the example:
 
