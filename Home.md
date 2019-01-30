@@ -9,9 +9,9 @@
 
 ## Introduction
 
-Chainode is a private blockchain designed to be fast, lightweight, and highly scalable. The network allows to exchange data (i.e. transactions) between trusted participants. These transactions are stored as blocks in a distributed ledger.
+Chainode is a private blockchain designed to be fast, lightweight, and highly scalable. The network allows to exchange data (transactions) between trusted participants. These transactions are stored as blocks in a distributed ledger.
 
-Chainode is written in pure Javascript for Node.js, and it is based on Kafka as communication system and block order. It is a work in progress.
+Chainode is written in pure Javascript for Node.js, and it is based on Kafka as communication system and block order.
 
 ## Table of contents
 - [**Introduction**](https://github.com/davidemiceli/chainode/wiki)
